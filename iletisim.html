@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Drama İzleme Rehberi | Dizi Öner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>K-Drama İzleme Rehberi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimda.html">Hakkımda</a></li>
+                <li><a href="iletisim.html">Dizi Öner</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-alani">
+            <h2>Bana Dizi Öner</h2>
+            <p>İzlememi tavsiye ettiğin bir K-Drama varsa aşağıdaki formu doldurarak listeme katkıda bulunabilirsin.</p>
+            
+            <form action="#" method="post">
+                <label for="ad">Adınız Soyadınız:</label>
+                <input type="text" id="ad" name="ad" placeholder="Adınızı girin" required>
+
+                <label for="eposta">E-posta Adresiniz:</label>
+                <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+
+                <label for="dizi">Önerdiğiniz Dizinin Adı:</label>
+                <input type="text" id="dizi" name="dizi" placeholder="Örn: Itaewon Class" required>
+
+                <label for="tur">Dizi Türü:</label>
+                <select id="tur" name="tur">
+                    <option value="romantik">Romantik / Komedi</option>
+                    <option value="aksiyon">Aksiyon / Gerilim</option>
+                    <option value="fantastik">Fantastik / Bilim Kurgu</option>
+                    <option value="dram">Dram / Aile</option>
+                    <option value="tarihi">Tarihi (Sageuk)</option>
+                </select>
+
+                <label for="yorum">Neden İzlemeliyim?</label>
+                <textarea id="yorum" name="yorum" rows="5" placeholder="Dizi hakkındaki düşüncelerini kısaca yazabilirsin..."></textarea>
+
+                <button type="submit">Öneriyi Gönder</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 K-Drama İzleme Rehberi - Web Tasarım Temelleri Ödevi</p>
+    </footer>
+
+</body>
+</html>

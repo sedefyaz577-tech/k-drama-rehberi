@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yorum Yap & Dizi Ekle | K-Drama Rehberi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>K-Drama İzleyici Rehberi & Yorum Alanı</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="diziler.html">Tüm Diziler (9)</a></li>
+                <li><a href="yorum-ekle.html">Yorum Yap & Dizi Ekle</a></li>
+                <li><a href="hakkimda.html">Hakkımda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Form: Mevcut 9 Diziden Birine Yorum Yapma -->
+        <section>
+            <h2>1. Mevcut Bir Diziye Yorum Yap ve Puan Ver</h2>
+            <p>Sitemizde yer alan dizilerden birini seçerek görüşlerini ve puanını paylaş.</p>
+            
+            <form action="#" method="post">
+                <label for="kullanici1">Kullanıcı Adınız:</label>
+                <input type="text" id="kullanici1" name="kullanici1" placeholder="Örn: @kdrama_sever" required>
+
+                <label for="secilen-dizi">Yorum Yapacağınız Dizi:</label>
+                <select id="secilen-dizi" name="secilen-dizi">
+                    <option value="mouse">Mouse</option>
+                    <option value="true-beauty">True Beauty</option>
+                    <option value="big-mouth">Big Mouth</option>
+                    <option value="tangerines">When Life Gives You Tangerines</option>
+                    <option value="crash-landing">Crash Landing on You</option>
+                    <option value="hello-monster">Hello Monster</option>
+                    <option value="my-demon">My Demon</option>
+                    <option value="weak-hero">Weak Hero Class 1</option>
+                    <option value="deaths-game">Death's Game</option>
+                </select>
+
+                <label for="puan1">Puanınız (1 - 10 Arası):</label>
+                <input type="number" id="puan1" name="puan1" min="1" max="10" value="10" required>
+
+                <label for="yorum1">Dizi Hakkındaki Yorumunuz:</label>
+                <textarea id="yorum1" name="yorum1" rows="4" placeholder="Dizi hakkında neler düşünüyorsunuz?" required></textarea>
+
+                <button type="submit">Yorumu Yayınla</button>
+            </form>
+        </section>
+
+        <!-- 2. Form: Yeni Film / Dizi Ekleme ve Puanlama -->
+        <section>
+            <h2>2. Yeni Bir Film veya Dizi Ekle ve Puanla</h2>
+            <p>Listemizde olmayan bir Kore dizisini veya filmini aşağıdan ekleyip incelemeni yazabilirsin.</p>
+            
+            <form action="#" method="post">
+                <label for="kullanici2">Adınız / Rumuzunuz:</label>
+                <input type="text" id="kullanici2" name="kullanici2" placeholder="Adınızı girin" required>
+
+                <label for="yeni-ad">Eklemek İstediğiniz Film / Dizi Adı:</label>
+                <input type="text" id="yeni-ad" name="yeni-ad" placeholder="Örn: Goblin veya Parasite" required>
+
+                <label for="yeni-tur">Türü:</label>
+                <select id="yeni-tur" name="yeni-tur">
+                    <option value="romantik">Romantik / Komedi</option>
+                    <option value="gerilim">Gerilim / Gizem</option>
+                    <option value="aksiyon">Aksiyon / Suç</option>
+                    <option value="fantastik">Fantastik / Bilim Kurgu</option>
+                    <option value="dram">Dram / Aile</option>
+                </select>
+
+                <label for="puan2">Verdiğiniz Puan (1 - 10 Arası):</label>
+                <input type="number" id="puan2" name="puan2" min="1" max="10" value="9" required>
+
+                <label for="yorum2">İnceleme ve Tavsiye Notunuz:</label>
+                <textarea id="yorum2" name="yorum2" rows="4" placeholder="Bu yapım neden izlenmeli? Kısa incelemenizi yazın..." required></textarea>
+
+                <button type="submit">Filmi / Diziyi Listeye Ekle</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 K-Drama İzleyici Rehberi - Web Tasarım Temelleri Ödevi</p>
+    </footer>
+
+</body>
+</html>
